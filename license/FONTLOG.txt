@@ -1,0 +1,18 @@
+Based on Open Sans 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans) 
+Retrieved June 2026
+
+2026-06-17 Ryan Barolet-Fogarty
+Added following ligature glyphs to represent TTRPG "Clocks" that render like pie charts
+
+c2_0	c2_1	c2_2										
+c3_0	c3_1	c3_2	c3_3									
+c4_0	c4_1	c4_2	c4_3	c4_4								
+c5_0	c5_1	c5_2	c5_3	c5_4	c5_5							
+c6_0	c6_1	c6_2	c6_3	c6_4	c6_5	c6_6						
+c7_0	c7_1	c7_2	c7_3	c7_4	c7_5	c7_6	c7_7					
+c8_0	c8_1	c8_2	c8_3	c8_4	c8_5	c8_6	c8_7	c8_8				
+c9_0	c9_1	c9_2	c9_3	c9_4	c9_5	c9_6	c9_7	c9_8	c9_9			
+c10_0	c10_1	c10_2	c10_3	c10_4	c10_5	c10_6	c10_7	c10_8	c10_9	c10_10		
+c11_0	c11_1	c11_2	c11_3	c11_4	c11_5	c11_6	c11_7	c11_8	c11_9	c11_10	c11_11	
+c12_0	c12_1	c12_2	c12_3	c12_4	c12_5	c12_6	c12_7	c12_8	c12_9	c12_10	c12_11	c12_12
+

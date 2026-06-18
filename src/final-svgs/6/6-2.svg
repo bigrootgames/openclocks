@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="120.20984mm"
+   height="120.20984mm"
+   viewBox="0 0 120.20984 120.20984"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4 (e7c3feb100, 2024-10-09)"
+   sodipodi:docname="6-2.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="1.4253648"
+     inkscape:cx="179.60314"
+     inkscape:cy="244.14802"
+     inkscape:window-width="1920"
+     inkscape:window-height="1011"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <inkscape:path-effect
+       effect="fill_between_many"
+       method="originald"
+       linkedpaths="#path1,0,1|#rect1,0,1"
+       id="path-effect1"
+       is_visible="true"
+       lpeversion="0"
+       join="true"
+       close="true"
+       autoreverse="true" />
+    <inkscape:path-effect
+       effect="fill_between_many"
+       method="originald"
+       linkedpaths="#path1,0,1|#rect1,0,1"
+       id="path-effect2"
+       is_visible="true"
+       lpeversion="0"
+       join="true"
+       close="true"
+       autoreverse="true" />
+    <inkscape:path-effect
+       effect="fill_between_many"
+       method="originald"
+       linkedpaths="#path1-2,0,1|#path1,0,1"
+       id="path-effect3"
+       is_visible="true"
+       lpeversion="0"
+       join="true"
+       close="true"
+       autoreverse="true" />
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-42.469513,-82.595441)">
+    <path
+       id="path20"
+       style="display:inline;fill:#000000;stroke:none;stroke-width:0.264583;stroke-opacity:1"
+       d="m 108.48242,142.70117 c 14.4349,8.33334 28.86979,16.66667 43.30469,25 4.32607,-8.52364 6.39275,-18.1388 5.94184,-27.69555 -0.34836,-7.53342 -2.32044,-14.95726 -5.67426,-21.76929 -0.12117,-0.856 -0.74411,-0.25369 -1.22605,0.0149 -14.11541,8.14999 -28.23081,16.29998 -42.34622,24.44997 z" />
+    <path
+       id="path17"
+       style="display:inline;fill:#000000;stroke:none;stroke-width:0.264583;stroke-opacity:1"
+       d="m 105.52734,137.58594 c 14.4362,-8.33529 28.8724,-16.67058 43.3086,-25.00586 -5.1763,-8.05722 -12.57195,-14.627772 -21.07227,-19.011721 -3.46172,-1.771747 -7.16329,-3.222733 -10.98561,-4.235505 -3.62885,-0.963296 -7.4546,-1.548527 -11.25072,-1.752776 0,16.668622 0,33.337242 0,50.005862 z" />
+    <path
+       id="rect1-7-7"
+       style="display:inline;stroke:#000000;stroke-width:0.209841;fill:#000000;fill-opacity:1"
+       d="m 152.28188,169.21072 -1.89508,3.28237 -97.5198,-56.30308 1.89508,-3.28237 z m -1.89509,-56.30309 1.89508,3.28237 -97.519797,56.30309 -1.895085,-3.28238 z m -49.70744,-26.510343 3.79016,-3e-6 V 199.00345 h -3.79016 z m 61.89508,56.303073 a 60,60 0 0 1 -60,60 60,60 0 0 1 -59.999997,-60 60,60 0 0 1 59.999997,-59.999999 60,60 0 0 1 60,59.999999 z M 101.76501,86.432512 c -13.142295,0.159863 -26.302886,5.171375 -36.253911,13.912118 -6.78818,5.94755 -12.136112,13.59688 -15.392575,21.97266 -2.36635,6.06376 -3.669869,12.65362 -3.805084,19.13624 -0.175062,7.62141 1.214041,15.26848 4.094149,22.36963 3.633954,9.00766 9.69509,17.07201 17.368747,23.10866 7.653411,6.01725 16.868944,10.01219 26.567372,11.44392 9.305802,1.38092 19.001332,0.35323 27.874042,-2.94162 12.02636,-4.42364 22.41998,-13.17896 28.90946,-24.27794 3.62568,-6.19486 6.06426,-13.18139 7.11437,-20.28421 0.85652,-5.80256 0.82337,-11.87442 -0.19196,-17.66553 -1.70041,-9.8451 -6.02277,-19.21565 -12.50347,-26.85645 -5.54946,-6.558593 -12.74734,-11.902901 -20.63856,-15.308103 -7.26649,-3.170576 -15.21881,-4.711223 -23.14258,-4.609375 z"
+       inkscape:label="six-shape" />
+  </g>
+</svg>

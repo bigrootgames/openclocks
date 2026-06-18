@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4 (e7c3feb100, 2024-10-09)"
+   sodipodi:docname="basic-circle-7.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="1.7600083"
+     inkscape:cx="387.78226"
+     inkscape:cy="539.202"
+     inkscape:window-width="1920"
+     inkscape:window-height="1011"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1"
+     showguides="true" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     style="display:inline">
+    <circle
+       style="display:inline;fill:none;stroke:#000000;stroke-width:0.264583;stroke-opacity:1"
+       id="path1"
+       cx="102.57443"
+       cy="142.70036"
+       r="60"
+       inkscape:label="outside circle" />
+    <path
+       id="path1-2"
+       style="display:inline;fill:none;stroke:#000000;stroke-width:0.264583;stroke-opacity:1"
+       d="m 101.76501,86.432513 c -13.142294,0.159863 -26.302882,5.171377 -36.253906,13.912117 -6.788185,5.94755 -12.136116,13.59688 -15.392578,21.97266 -2.366348,6.06376 -3.669868,12.65362 -3.805082,19.13624 -0.175065,7.62141 1.214036,15.26848 4.094144,22.36962 3.633952,9.00767 9.69509,17.07201 17.368746,23.10867 7.653413,6.01725 16.868946,10.01219 26.567375,11.44392 9.305801,1.38092 19.001331,0.35323 27.874041,-2.94162 12.02636,-4.42364 22.41998,-13.17896 28.90946,-24.27794 3.62566,-6.19487 6.06426,-13.18139 7.11437,-20.28421 0.85652,-5.80256 0.82337,-11.87442 -0.19196,-17.66553 -1.70041,-9.8451 -6.02277,-19.21565 -12.50347,-26.85645 -5.54946,-6.558593 -12.74734,-11.902902 -20.63856,-15.308102 -7.26649,-3.170578 -15.21881,-4.711222 -23.14258,-4.609375 z"
+       inkscape:label="inside circle" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.149497;stroke-opacity:1"
+       id="rect1"
+       width="3.8510001"
+       height="56.258503"
+       x="100.64918"
+       y="86.366745"
+       inkscape:transform-center-x="-0.00024454388"
+       inkscape:transform-center-y="-28.204367" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.149497;stroke-opacity:1"
+       id="rect8"
+       width="3.8510001"
+       height="56.258503"
+       x="173.5965"
+       y="-47.55732"
+       inkscape:transform-center-x="-22.051218"
+       inkscape:transform-center-y="-17.584944"
+       transform="rotate(51.428571)" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.149497;stroke-opacity:1"
+       id="rect9"
+       width="3.8510001"
+       height="56.258503"
+       x="114.37235"
+       y="-188.09012"
+       inkscape:transform-center-x="-27.497182"
+       inkscape:transform-center-y="6.2762942"
+       transform="rotate(102.85714)" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.149497;stroke-opacity:1"
+       id="rect10"
+       width="3.8510001"
+       height="56.258503"
+       x="-32.426258"
+       y="-229.40758"
+       inkscape:transform-center-x="-12.237206"
+       inkscape:transform-center-y="25.411351"
+       transform="rotate(154.28571)" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.149497;stroke-opacity:1"
+       id="rect11"
+       width="3.8510001"
+       height="56.258503"
+       x="-156.25699"
+       y="-140.39682"
+       inkscape:transform-center-x="12.237652"
+       inkscape:transform-center-y="25.411151"
+       transform="rotate(-154.28571)" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.149497;stroke-opacity:1"
+       id="rect12"
+       width="3.8510001"
+       height="56.258503"
+       x="-163.87279"
+       y="11.915241"
+       inkscape:transform-center-x="27.497285"
+       inkscape:transform-center-y="6.2758332"
+       transform="rotate(-102.85714)" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.149497;stroke-opacity:1"
+       id="rect13"
+       width="3.8510001"
+       height="56.258503"
+       x="-49.53878"
+       y="112.83453"
+       inkscape:transform-center-x="22.050903"
+       inkscape:transform-center-y="-17.585319"
+       transform="rotate(-51.428571)" />
+  </g>
+</svg>
