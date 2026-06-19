@@ -7,7 +7,7 @@ Open Clocks is a font based on Open Sans Regular that can be used to render Tabl
 Open Clocks is a derivative work of Open Sans created under the SIL Open Font License (https://openfontlicense.org/how-to-modify-ofl-fonts/).
 
 ## Installation
-Follow your operating system's normal method of installing fonts.  This font's format is OpenType.
+The pre-built font can be found in the built-font/ folder.  Download it and follow your operating system's normal method of installing fonts.  This font's format is OpenType.
 
 ## Usage:
 In a ligature-enabled text application, small TTRPG clocks can be created by typing the format "( filled / total )". For instance a 3 / 4 filled clock (3/4) . You must of course set the application to use this font in order to see the clocks.  See the test file and reference render under tests/ to check if you are getting the right rendering.
